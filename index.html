@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>한국만화인협동조합 | 현업 만화가가 직접 찾아가는 수업</title>
+  <meta name="description" content="학교 · 도서관 · 공공기관 · 기업 어디든 찾아갑니다. 검증된 만화가 강사가 대상과 차시에 맞춘 수업을 진행합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="한국만화인협동조합 홈">
+        <span class="logo__img"><img src="images/logo.png" alt="" /></span>
+        <span class="logo__text">
+          <strong>HM COOPERATIVE</strong>
+          <small>한국만화인협동조합</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="주 메뉴">
+        <a href="#booking">회사소개</a>
+        <a href="#education">강의·교육</a>
+        <a href="#dispatch">사업분야</a>
+        <a href="#news">공지사항</a>
+      </nav>
+      <div class="header__right">
+        <span class="lang"><a href="#" class="is-active">KR</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#">EN</a></span>
+        <a href="#cta" class="btn btn--white btn--sm">강사 파견 문의</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__row">
+        <div class="hero__copy">
+          <span class="eyebrow"><img src="images/dot-hero.svg" width="8" height="8" alt="" />만화 · 웹툰 강사 파견 · 출강 수업</span>
+          <h1 class="hero__title">현업 만화가가<br />직접 찾아가는 수업</h1>
+          <p class="hero__desc">학교 · 도서관 · 공공기관 · 기업 어디든 찾아갑니다.<br />검증된 만화가 강사가 대상과 차시에 맞춘 수업을 진행합니다.</p>
+          <div class="hero__ctas">
+            <a href="#cta" class="btn btn--white btn--lg">강사 파견 문의&nbsp;&nbsp;→</a>
+            <a href="#education" class="btn btn--outline-white btn--lg">강의 프로그램 보기</a>
+          </div>
+          <div class="hero__thumbs" id="heroThumbs">
+            <button class="thumb is-active" data-tags="#출강,#웹툰입문,#8차시" data-title="○○초등학교<br>웹툰 입문 클래스" data-desc="칸 나누기부터 4컷 완성까지" data-date="2026.12 · 출강 수업" aria-label="마지막 의사는 벚꽃을 바라보며"><img src="images/thumb-1.png" alt="마지막 의사는 벚꽃을 바라보며" /></button>
+            <button class="thumb" data-tags="#출강,#캐릭터,#4차시" data-title="○○중학교<br>캐릭터 디자인 클래스" data-desc="나만의 캐릭터 설정부터 시트 완성까지" data-date="2026.12 · 출강 수업" aria-label="국선변호사 2"><img src="images/thumb-2.png" alt="국선변호사 2" /></button>
+            <button class="thumb" data-tags="#정규,#웹툰아카데미,#15차시" data-title="경산웹툰창작소<br>웹툰 아카데미 고급반" data-desc="시놉시스와 콘티로 이야기 설계하기" data-date="2026.12 · 정규 과정" aria-label="자인 1980's"><img src="images/thumb-3.png" alt="자인 1980's" /></button>
+            <button class="thumb" data-tags="#특강,#진로교육,#1차시" data-title="○○대학교<br>웹툰 작가 진로 특강" data-desc="현업 작가가 들려주는 연재 이야기" data-date="2026.11 · 특강" aria-label="벽사의 눈"><img src="images/thumb-4.png" alt="벽사의 눈" /></button>
+            <button class="thumb" data-tags="#원데이,#체험,#2차시" data-title="경산웹툰창작소<br>원데이 클래스" data-desc="하루 만에 완성하는 나의 첫 4컷 만화" data-date="2027.01 · 원데이 클래스" aria-label="시간여행자"><img src="images/thumb-5.png" alt="시간여행자" /></button>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <article class="feature-card" id="featureCard">
+            <span class="badge">NOW TEACHING</span>
+            <div class="feature-card__info">
+              <div class="feature-card__tags" id="featureTags">
+                <span>#출강</span><span>#웹툰입문</span><span>#8차시</span>
+              </div>
+              <h2 class="feature-card__title" id="featureTitle">○○초등학교<br />웹툰 입문 클래스</h2>
+              <p class="feature-card__desc" id="featureDesc">칸 나누기부터 4컷 완성까지</p>
+              <div class="feature-card__meta">
+                <span id="featureDate">2026.12 · 출강 수업</span>
+                <a href="#dispatch">VIEW&nbsp;&nbsp;→</a>
+              </div>
+            </div>
+          </article>
+          <div class="peek-card" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow-text">PARTNERS</p>
+          <h2 class="partners__title">많은 기관과 기업이<br />한국만화인협동조합과 함께하고 있습니다</h2>
+        </div>
+        <div class="logo-marquee">
+          <div class="logo-track" id="logoTrack">
+            <div class="logo-box"><img src="images/partner-sbs.png" alt="SBS아카데미" style="width:126px;height:33px" /></div>
+            <div class="logo-box"><span class="crop" style="width:128px;height:23px"><img src="images/partner-kakaopage.png" alt="카카오페이지" style="width:131.58%;height:428.13%;left:-15.79%;top:-158.9%" /></span></div>
+            <div class="logo-box"><img src="images/partner-gumi.png" alt="구미대학교" style="width:62px;height:62px" /></div>
+            <div class="logo-box"><span class="crop" style="width:115px;height:36px"><img src="images/partner-gyeonggi-welfare.png" alt="경기복지재단" style="width:105.26%;height:111.11%;left:-2.11%;top:-5.56%" /></span></div>
+            <div class="logo-box"><img src="images/partner-andong.png" alt="국립안동대학교" style="width:62px;height:62px" /></div>
+            <div class="logo-box"><img src="images/partner-gyeongsan.png" alt="경산시" style="width:98px;height:43px" /></div>
+            <div class="logo-box"><span class="crop" style="width:128px;height:28px"><img src="images/partner-senior.png" alt="대한노인회" style="width:100%;height:125%;left:0;top:-12.5%" /></span></div>
+            <div class="logo-box"><span class="crop" style="width:128px;height:24px"><img src="images/partner-gb-sports.png" alt="경상북도체육회" style="width:140.85%;height:204.08%;left:-18.31%;top:-53.06%" /></span></div>
+            <div class="logo-box"><span class="crop" style="width:128px;height:17px"><img src="images/partner-gb-culture.png" alt="경북문화재단 콘텐츠진흥원" style="width:102.04%;height:227.27%;left:-1.02%;top:-63.64%" /></span></div>
+            <div class="logo-box"><img src="images/partner-saeil.png" alt="새일" style="width:62px;height:62px" /></div>
+            <div class="logo-box"><span class="crop" style="width:128px;height:24px"><img src="images/partner-goodneighbors.png" alt="굿네이버스" style="width:161.29%;height:459.35%;left:-30.65%;top:-178.38%" /></span></div>
+            <div class="logo-box"><img src="images/partner-defense.png" alt="국방정신전력원" style="width:64px;height:62px" /></div>
+            <div class="logo-box"><img src="images/partner-naver-series.png" alt="네이버 시리즈" style="width:128px;height:28px" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instructor Booking -->
+    <section class="booking" id="booking">
+      <div class="container">
+        <div class="booking__title">
+          <h2>강사 섭외</h2>
+          <span class="booking__line"></span>
+        </div>
+        <div class="booking__body">
+          <div class="booking__copy">
+            <h3 class="booking__headline">원하는 수업을 고르면<br /><span class="highlight">현업 작가</span>가 찾아갑니다</h3>
+            <p class="booking__lead">한국만화인협동조합은</p>
+            <p class="booking__text">기관에는 검증된 작가 및 강사를 연결하고<br />작가에게는 출강의 기회를 넓혀 드립니다.</p>
+            <p class="booking__note">(학교, 도서관, 공공기관, 기업, 청소년센터 등<br />만화 · 웹툰 교육이 필요한 곳 어디든 파견 가능)</p>
+            <a href="#cta" class="btn btn--primary-square">강사 섭외 바로가기</a>
+          </div>
+          <div class="instructor-slider">
+            <a href="#" class="instructor-slider__more">추천 강사 더보기&nbsp;&nbsp;›</a>
+            <article class="instructor-card">
+              <div class="instructor-card__info">
+                <div class="instructor-card__top">
+                  <p class="instructor-card__role">- 웹툰 작가 · 강사 -</p>
+                  <p class="instructor-card__name">조재호</p>
+                  <span class="instructor-card__bar"></span>
+                  <p class="instructor-card__quote">그리는 즐거움부터<br />한 편을 완성하는 끈기까지</p>
+                  <p class="instructor-card__desc">현업 작가가 직접 진행하는 웹툰 창작 수업.<br />처음 그리는 학생도 끝까지 완성하도록 이끕니다.</p>
+                  <p class="instructor-card__tags">#웹툰입문 #캐릭터디자인 #디지털작화 #진로교육</p>
+                </div>
+                <img src="images/dots.svg" width="94" height="9" alt="" />
+              </div>
+              <div class="instructor-card__photo">강사 사진</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Programs -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-text">EDUCATION</p>
+            <h2 class="section-title">현업 작가가 직접 가르치는<br />만화·웹툰 강의</h2>
+            <p class="section-desc">현업 작가가 커리큘럼을 짜고 수업까지 맡습니다. 대상과 차시에 맞춰 구성합니다.</p>
+          </div>
+          <a href="#cta" class="text-link">강의 문의&nbsp;&nbsp;→</a>
+        </div>
+
+        <div class="chip-tabs" id="programTabs" role="tablist">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">전체</button>
+          <button class="chip" data-filter="school" role="tab" aria-selected="false">초·중·고</button>
+          <button class="chip" data-filter="youth" role="tab" aria-selected="false">청소년·성인</button>
+          <button class="chip" data-filter="pre" role="tab" aria-selected="false">예비 작가</button>
+          <button class="chip" data-filter="org" role="tab" aria-selected="false">기관·기업</button>
+        </div>
+
+        <div class="program-grid" id="programGrid">
+          <article class="program-card" data-target="school">
+            <div class="program-card__top"><span class="target-chip">초·중·고</span><span class="program-card__num">01</span></div>
+            <h3 class="program-card__title">웹툰 아카데미(초급반)</h3>
+            <p class="program-card__desc">칸 나누기부터 말풍선, 짧은 4컷 완성까지. 처음 그리는 학생도 한 편을 끝까지 완성합니다.</p>
+            <div class="program-card__bottom"><span>4~8차시 · 오프라인</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+          <article class="program-card" data-target="school">
+            <div class="program-card__top"><span class="target-chip">초·중·고</span><span class="program-card__num">03</span></div>
+            <h3 class="program-card__title">웹툰 아카데미(중급반)</h3>
+            <p class="program-card__desc">태블릿과 작화 프로그램으로 선화, 채색, 마감까지 실습합니다.</p>
+            <div class="program-card__bottom"><span>8차시 · 오프라인</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+          <article class="program-card" data-target="youth">
+            <div class="program-card__top"><span class="target-chip">청소년·성인</span><span class="program-card__num">02</span></div>
+            <h3 class="program-card__title">웹툰 아카데미(고급반)</h3>
+            <p class="program-card__desc">나만의 캐릭터를 만들고 시놉시스와 콘티로 이야기를 설계하는 과정입니다.</p>
+            <div class="program-card__bottom"><span>15차시 · 오프라인</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+          <article class="program-card" data-target="pre">
+            <div class="program-card__top"><span class="target-chip">예비 작가</span><span class="program-card__num">04</span></div>
+            <h3 class="program-card__title">예비 작가 포트폴리오</h3>
+            <p class="program-card__desc">공모전과 플랫폼 투고를 목표로 원고를 다듬고 현업 작가가 1:1로 피드백합니다.</p>
+            <div class="program-card__bottom"><span>10차시 · 소그룹/1:1</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+          <article class="program-card" data-target="school">
+            <div class="program-card__top"><span class="target-chip">초·중·고</span><span class="program-card__num">05</span></div>
+            <h3 class="program-card__title">학습만화 제작 체험</h3>
+            <p class="program-card__desc">교과 내용을 만화로 풀어보며 이해와 표현력을 함께 키우는 교과 연계 수업입니다.</p>
+            <div class="program-card__bottom"><span>2~4차시 · 출강</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+          <article class="program-card" data-target="org">
+            <div class="program-card__top"><span class="target-chip">기관·기업</span><span class="program-card__num">06</span></div>
+            <h3 class="program-card__title">기관 맞춤형 특강</h3>
+            <p class="program-card__desc">도서관·청소년센터 원데이 특강, 교사 직무연수 등 목적에 맞춰 설계합니다.</p>
+            <div class="program-card__bottom"><span>차시 협의 · 출강</span><a href="#">자세히 보기&nbsp;&nbsp;→</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lecture Dispatch -->
+    <section class="section section--gray" id="dispatch">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-text">LECTURE DISPATCH</p>
+            <h2 class="section-title">원하는 곳으로,<br />작가가 직접 찾아갑니다</h2>
+            <p class="section-desc">학교·도서관·기관 어디든 출강하고, 온라인으로도 수업합니다.</p>
+          </div>
+        </div>
+
+        <div class="benefit-strip">
+          <div class="benefit"><span class="benefit__num">01</span><strong>검증된 현업 작가</strong><p>연재 경력이 있는 작가만 강사로 배정</p></div>
+          <div class="benefit"><span class="benefit__num">02</span><strong>맞춤 커리큘럼</strong><p>대상·차시·목적에 맞춰 수업 설계</p></div>
+          <div class="benefit"><span class="benefit__num">03</span><strong>수업 자료 제공</strong><p>교안, 활동지, 실습 도구까지 준비</p></div>
+          <div class="benefit"><span class="benefit__num">04</span><strong>결과 리포트</strong><p>수업 후 결과물과 만족도 보고서 제공</p></div>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card">
+            <p class="mode-card__label">ON-SITE</p>
+            <h3 class="mode-card__title">출강 수업</h3>
+            <p class="mode-card__desc">학교, 도서관, 청소년센터, 기업 등 원하는 장소로 작가가 방문합니다.</p>
+            <div class="pill-row"><span class="pill">단체 특강</span><span class="pill">정규 과정</span></div>
+          </article>
+          <article class="mode-card">
+            <p class="mode-card__label">OFFLINE</p>
+            <h3 class="mode-card__title">오프라인 수업</h3>
+            <p class="mode-card__desc">협업 작가가 알려주는 만화 수업을 운영합니다.</p>
+            <div class="pill-row"><span class="pill">강의</span><span class="pill">정규 과정</span></div>
+          </article>
+          <article class="mode-card">
+            <p class="mode-card__label">GROUP · 1:1</p>
+            <h3 class="mode-card__title">단체 / 1:1</h3>
+            <p class="mode-card__desc">대규모 특강부터 소그룹, 1:1 집중 코칭까지 인원에 맞춰 운영합니다.</p>
+            <div class="pill-row"><span class="pill">소그룹</span><span class="pill">1:1 코칭</span></div>
+          </article>
+        </div>
+
+        <div class="live-classes">
+          <div class="live-classes__head">
+            <h3><img src="images/dot-live.svg" width="8" height="8" alt="" />지금 진행 중인 강의</h3>
+            <a href="#" class="live-classes__more">더보기&nbsp;&nbsp;→</a>
+          </div>
+          <div class="live-table" role="table" aria-label="지금 진행 중인 강의">
+            <div class="live-row live-row--head" role="row">
+              <span class="col-org" role="columnheader">기관</span>
+              <span class="col-course" role="columnheader">과정</span>
+              <span class="col-date" role="columnheader">기간</span>
+              <span class="col-status" role="columnheader">상태</span>
+            </div>
+            <div class="live-row" role="row">
+              <span class="col-org" role="cell">○○초등학교</span>
+              <span class="col-course" role="cell">찾아가는 웹툰교실(2차시)</span>
+              <span class="col-date" role="cell">12.02 – 12.23</span>
+              <span class="col-status" role="cell"><span class="status">진행중</span></span>
+            </div>
+            <div class="live-row" role="row">
+              <span class="col-org" role="cell">○○중학교</span>
+              <span class="col-course" role="cell">찾아가는 웹툰교실(3차시)</span>
+              <span class="col-date" role="cell">12.05 – 12.26</span>
+              <span class="col-status" role="cell"><span class="status">진행중</span></span>
+            </div>
+            <div class="live-row" role="row">
+              <span class="col-org" role="cell">경산웹툰창작소</span>
+              <span class="col-course" role="cell">웹툰 아카데미(고급반)</span>
+              <span class="col-date" role="cell">12.09 – 01.13</span>
+              <span class="col-status" role="cell"><span class="status">진행중</span></span>
+            </div>
+            <div class="live-row" role="row">
+              <span class="col-org" role="cell">경산웹툰창작소</span>
+              <span class="col-course" role="cell">원데이클래스</span>
+              <span class="col-date" role="cell">01.08 – 01.09</span>
+              <span class="col-status" role="cell"><span class="status">모집중</span></span>
+            </div>
+            <div class="live-row" role="row">
+              <span class="col-org" role="cell">○○대학교</span>
+              <span class="col-course" role="cell">특강</span>
+              <span class="col-date" role="cell">11.18 – 11.18</span>
+              <span class="col-status" role="cell"><span class="status status--done">완료</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Cartoonist Instructor -->
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-text">WHY CARTOONIST</p>
+            <h2 class="section-title">현업 강사라서<br />수업이 달라집니다</h2>
+            <p class="section-desc">그리는 법만이 아니라, 한 편을 끝까지 완성하는 경험을 가르칩니다.</p>
+          </div>
+        </div>
+        <div class="advantage-grid">
+          <article class="advantage-card">
+            <span class="num-chip">01</span>
+            <h3>현업 작가가<br />직접 가르칩니다</h3>
+            <p>플랫폼에 연재해 본 현업 작가가 실제 작업 방식 그대로 수업합니다.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="num-chip">02</span>
+            <h3>결과물이 남는<br />완성형 수업</h3>
+            <p>차시가 끝나면 학생마다 완성된 만화 한 편이 남도록 설계합니다.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="num-chip">03</span>
+            <h3>공공기관이 믿는<br />사회적기업</h3>
+            <p>2022년 인증 사회적기업으로 공공기관 · 학교와 꾸준히 협업해 왔습니다.</p>
+          </article>
+          <article class="advantage-card">
+            <span class="num-chip">04</span>
+            <h3>창작 공간 운영<br />노하우</h3>
+            <p>2024년부터 경산웹툰창작소를 위탁운영하며 교육 프로그램을 운영합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-text">PROCESS</p>
+            <h2 class="section-title">문의부터 수업까지,<br />다섯 단계로 진행됩니다</h2>
+            <p class="section-desc">강의 문의 후 어떤 순서로 수업이 준비되는지 알려드립니다.</p>
+          </div>
+          <a href="#cta" class="text-link">강의 문의&nbsp;&nbsp;→</a>
+        </div>
+        <ol class="steps">
+          <li class="step"><div class="step__head"><span class="step__circle">01</span><span class="step__line"></span></div><p class="step__label">STEP 01</p><h3>상담 · 문의</h3><p class="step__desc">대상, 인원, 차시, 희망 일정을 확인합니다.</p></li>
+          <li class="step"><div class="step__head"><span class="step__circle">02</span><span class="step__line"></span></div><p class="step__label">STEP 02</p><h3>커리큘럼 설계</h3><p class="step__desc">목적에 맞춰 차시별 수업안을 제안합니다.</p></li>
+          <li class="step"><div class="step__head"><span class="step__circle">03</span><span class="step__line"></span></div><p class="step__label">STEP 03</p><h3>강사 배정</h3><p class="step__desc">대상과 주제에 맞는 작가를 매칭합니다.</p></li>
+          <li class="step"><div class="step__head"><span class="step__circle">04</span><span class="step__line"></span></div><p class="step__label">STEP 04</p><h3>수업 진행</h3><p class="step__desc">교안 · 활동지 · 실습 도구를 준비해 진행합니다.</p></li>
+          <li class="step"><div class="step__head"><span class="step__circle">05</span></div><p class="step__label">STEP 05</p><h3>결과 리포트</h3><p class="step__desc">결과물과 만족도 보고서를 전달합니다.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--faq" id="faq">
+      <div class="container">
+        <div class="section-head section-head--stack">
+          <p class="eyebrow-text eyebrow-text--tight">FAQ</p>
+          <h2 class="section-title">자주 묻는 질문</h2>
+          <p class="section-desc section-desc--normal">인원, 장소, 장비부터 커리큘럼까지, 강의 문의 전에 가장 많이 묻는 질문을 정리했습니다.</p>
+        </div>
+        <div class="faq-panel">
+          <div class="chip-tabs chip-tabs--faq" id="faqTabs" role="tablist">
+            <button class="chip is-active" role="tab" aria-selected="true">교육 · 강사 파견</button>
+            <button class="chip" role="tab" aria-selected="false">웹툰 제작</button>
+            <button class="chip" role="tab" aria-selected="false">협업 · 기타</button>
+          </div>
+          <div class="faq-list" id="faqList">
+            <div class="faq-item is-open">
+              <button class="faq-q" aria-expanded="true"><span>Q.&nbsp;&nbsp;최소 몇 명부터 수업할 수 있나요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>1:1 코칭부터 대규모 특강까지 가능합니다. 인원에 맞춰 강사 수와 진행 방식을 조정해 드립니다.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false"><span>Q.&nbsp;&nbsp;수업 장소나 지역 제한이 있나요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>전국 어디든 출강 가능합니다. 지역과 일정에 따라 교통비 등 세부 사항은 상담 시 안내해 드립니다.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false"><span>Q.&nbsp;&nbsp;원하는 작가를 강사로 지정할 수 있나요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>희망하시는 작가가 있다면 문의 시 알려주세요. 일정이 맞으면 우선 배정해 드립니다.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false"><span>Q.&nbsp;&nbsp;커리큘럼을 기관에 맞게 바꿀 수 있나요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>네. 대상, 차시, 수업 목적에 맞춰 차시별 수업안을 새로 설계해 제안해 드립니다.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false"><span>Q.&nbsp;&nbsp;태블릿 같은 장비가 필요한가요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>종이와 펜으로 진행하는 수업도 있습니다. 디지털 작화 수업은 장비 여건에 맞춰 함께 준비합니다.</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false"><span>Q.&nbsp;&nbsp;수업이 끝나면 무엇을 받을 수 있나요?</span><i class="faq-icon"></i></button>
+              <div class="faq-a"><p>학생별 완성 결과물과 함께 수업 결과 및 만족도 보고서를 전달해 드립니다.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & SNS -->
+    <section class="section section--gray section--news" id="news">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow-text">NEWS</p>
+            <h2 class="section-title">한국만화인협동조합 소식</h2>
+          </div>
+          <a href="#" class="text-link">더보기&nbsp;&nbsp;→</a>
+        </div>
+        <div class="news-row">
+          <div class="news-list">
+            <div class="news-tabs" id="newsTabs" role="tablist">
+              <button class="is-active" data-filter="notice" role="tab" aria-selected="true">공지사항</button>
+              <button data-filter="news" role="tab" aria-selected="false">소식</button>
+              <button data-filter="card" role="tab" aria-selected="false">카드뉴스</button>
+            </div>
+            <ul>
+              <li class="news-item"><span class="news-tag">공지</span><a href="#">2026 만화·웹툰 창작 클래스 수강생 모집</a><time datetime="2026-12-08">2026.12.08</time></li>
+              <li class="news-item"><span class="news-tag news-tag--dark">소식</span><a href="#">브랜드 웹툰 신규 프로젝트 연재 시작</a><time datetime="2026-11-27">2026.11.27</time></li>
+              <li class="news-item"><span class="news-tag news-tag--dark">소식</span><a href="#">예비 작가 포트폴리오 멘토링 진행</a><time datetime="2026-11-14">2026.11.14</time></li>
+              <li class="news-item"><span class="news-tag">공지</span><a href="#">홈페이지 리뉴얼 오픈 안내</a><time datetime="2026-11-02">2026.11.02</time></li>
+            </ul>
+          </div>
+          <aside class="sns-box">
+            <p class="sns-box__label">FOLLOW US</p>
+            <p class="sns-box__title">작업 과정과 신작 소식을<br />SNS에서 먼저 만나보세요</p>
+            <a class="sns-link" href="https://www.instagram.com/manhwaro2013/" target="_blank" rel="noopener"><span>Instagram</span><b>↗</b></a>
+            <a class="sns-link" href="https://www.youtube.com/@hmcoop5118" target="_blank" rel="noopener"><span>YouTube</span><b>↗</b></a>
+            <a class="sns-link" href="https://blog.naver.com/nemocon2019" target="_blank" rel="noopener"><span>Naver Blog</span><b>↗</b></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="cta-band" id="cta">
+      <div class="container cta-band__inner">
+        <div>
+          <p class="cta-band__title">우리 기관에 맞는 수업이 궁금하신가요?</p>
+          <p class="cta-band__desc">대상, 인원, 차시만 알려주시면 커리큘럼과 강사를 제안해 드립니다.</p>
+        </div>
+        <a href="mailto:manhwaro2013@naver.com" class="btn btn--primary btn--lg">강사 파견 문의&nbsp;&nbsp;→</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="logo__img"><img src="images/logo.png" alt="" /></span>
+          <div>
+            <strong>HM COOPERATIVE</strong>
+            <small>한국만화인협동조합</small>
+          </div>
+        </div>
+        <div class="footer__social">
+          <a href="https://blog.naver.com/nemocon2019" target="_blank" rel="noopener" aria-label="네이버 블로그"><img src="images/icon-naver-blog.svg" width="22" height="22" alt="" /></a>
+          <a href="https://www.youtube.com/@hmcoop5118" target="_blank" rel="noopener" aria-label="유튜브"><img src="images/icon-youtube.svg" width="22" height="22" alt="" /></a>
+          <a href="https://www.instagram.com/manhwaro2013/" target="_blank" rel="noopener" aria-label="인스타그램"><img src="images/icon-instagram.svg" width="22" height="22" alt="" /></a>
+          <span aria-label="X"><img src="images/icon-x.svg" width="22" height="22" alt="" /></span>
+        </div>
+      </div>
+      <hr class="footer__divider" />
+      <div class="footer__info">
+        <p>상호&nbsp;&nbsp;한국만화인협동조합&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;주소&nbsp;&nbsp;경북 경산시 경산로44길 7 5층</p>
+        <p>전화&nbsp;&nbsp;053-801-7171&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;팩스&nbsp;&nbsp;053-818-7172&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;이메일&nbsp;&nbsp;manhwaro2013@naver.com</p>
+        <p class="footer__copy">COPYRIGHT © HM Cooperative. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
